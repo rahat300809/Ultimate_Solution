@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ultimate Solution — Premium Enterprise Business Platform. Professional corporate services, consulting, travel and technology.">
+  <meta property="og:title" content="Ultimate Solution — Enterprise Business Platform">
+  <meta property="og:description" content="A cinematic, fully dynamic business operating platform.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1A1A1A">
+  <title>Ultimate Solution — Enterprise Business Platform</title>
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/design-system.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-analytics-compat.js"></script>
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyCU3zIG4KnnfJhScZX7k3o9a5nGfUTdvs4",
+      authDomain: "rootmaker300809.firebaseapp.com",
+      databaseURL: "https://rootmaker300809-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "rootmaker300809",
+      storageBucket: "rootmaker300809.firebasestorage.app",
+      messagingSenderId: "255664314333",
+      appId: "1:255664314333:web:0681ee39b07d84f1744834",
+      measurementId: "G-TLDL8J0335"
+    };
+    firebase.initializeApp(firebaseConfig);
+    firebase.analytics();
+  </script>
+</head>
+<body>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toast-container" role="status" aria-live="polite"></div>
+
+<!-- Navigation -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation"></nav>
+
+<!-- Skip to main content (accessibility) -->
+<a href="#main-content" class="btn btn-sm" style="position:fixed;top:-999px;left:16px;z-index:9999;background:var(--olive);color:white" 
+   onfocus="this.style.top='16px'" onblur="this.style.top='-999px'">Skip to content</a>
+
+<!-- Main Content -->
+<main id="main-content">
+
+  <!-- 1. Hero -->
+  <section id="hero" aria-label="Hero section"></section>
+
+  <!-- 2. Stats -->
+  <section id="stats" class="section-sm" aria-label="Key statistics"></section>
+
+  <!-- Categories Overview -->
+  <section id="categories" class="section-sm" aria-label="Service categories"></section>
+
+  <!-- 3. About (How it Works) -->
+  <section id="about" class="section" aria-label="About us">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal"><span class="section-label-line"></span>Our Process</div>
+        <h2 class="section-title reveal">How We Operate</h2>
+        <p class="section-subtitle reveal">A refined, collaborative approach designed to achieve optimal project results.</p>
+      </div>
+      <div class="process-grid" style="margin-top:4rem">
+        <div class="reveal" data-delay="0">
+          <div class="process-number">01</div>
+          <h3>Discovery</h3>
+          <p>We analyze your business model, target market, and structural opportunities to define a clear project brief.</p>
+        </div>
+        <div class="reveal" data-delay="100">
+          <div class="process-number">02</div>
+          <h3>Strategy</h3>
+          <p>Our consultants map a custom implementation strategy detailing milestones, technology stack, and metrics.</p>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="process-number">03</div>
+          <h3>Execution</h3>
+          <p>Our cross-functional teams execute with precision, providing regular builds and transparency throughout.</p>
+        </div>
+        <div class="reveal" data-delay="300">
+          <div class="process-number">04</div>
+          <h3>Scale</h3>
+          <p>Post-launch, we monitor analytics, optimize user experience, and help scale operations globally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Testimonials -->
+  <section id="testimonials" class="section" aria-label="Client testimonials"></section>
+
+  <!-- 5. Partners -->
+  <section id="partners" aria-label="Our partners"></section>
+
+  <!-- 6. Blog -->
+  <section id="blog" class="section" aria-label="Latest news and insights"></section>
+
+  <!-- 7. CTA -->
+  <section id="cta" class="section" aria-label="Call to action"></section>
+
+  <!-- 8. Contact -->
+  <section id="contact" class="section" aria-label="Contact us"></section>
+
+</main>
+
+<!-- Footer -->
+<footer id="footer" role="contentinfo"></footer>
+
+<!-- Scripts -->
+<script src="assets/js/store.js?v=3.1.2"></script>
+<script src="assets/js/animations.js?v=3.1.2"></script>
+<script src="assets/js/landing.js?v=3.1.2"></script>
+<script src="assets/js/chat.js?v=3.1.2"></script>
+
+</body>
+</html>
